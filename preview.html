@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afnan Perfumes</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+}
+
+/* Navbar */
+header {
+    background: black;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    cursor: pointer;
+}
+
+nav ul li:hover {
+    color: gold;
+}
+
+/* Hero Section */
+.hero {
+    height: 400px;
+    background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+}
+
+/* Products */
+.products {
+    padding: 40px;
+    text-align: center;
+}
+
+.products h2 {
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+button {
+    background: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: gold;
+    color: black;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Afnan Perfumes</h1>
+    <nav>
+        <ul>
+            <li onclick="scrollToSection('home')">Home</li>
+            <li onclick="scrollToSection('products')">Products</li>
+            <li onclick="scrollToSection('about')">About</li>
+            <li onclick="scrollToSection('contact')">Contact</li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Luxury Fragrances by Afnan</h2>
+</section>
+
+<section class="products" id="products">
+    <h2>Our Collection</h2>
+    <div class="grid">
+
+        <!-- 10 Product Cards -->
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?perfume1">
+            <h3>Classic Oud</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?perfume2">
+            <h3>Royal Musk</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?perfume3">
+            <h3>Amber Touch</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?perfume4">
+            <h3>Fresh Bloom</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?perfume5">
+            <h3>Velvet Rose</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?fragrance">
+            <h3>Golden Essence</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?luxury-perfume">
+            <h3>Noir Edition</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?attar">
+            <h3>Desert Oud</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?arabic-perfume">
+            <h3>Arabian Nights</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x300/?perfume-bottle">
+            <h3>Signature Blend</h3>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="products" id="about">
+    <h2>About Afnan</h2>
+    <p>Afnan Perfumes delivers premium fragrances inspired by elegance, tradition, and modern luxury.</p>
+</section>
+
+<section class="products" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@afnanperfumes.com</p>
+    <p>Phone: +92 300 0000000</p>
+</section>
+
+<footer>
+    <p>© 2026 Afnan Perfumes. All rights reserved.</p>
+</footer>
+
+<script>
+function buyNow() {
+    alert("Thank you for your interest! Purchase feature coming soon.");
+}
+
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
